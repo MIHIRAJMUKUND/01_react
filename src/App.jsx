@@ -11,6 +11,7 @@ const App = () => {
       <div id="parent2">
         <h1 id="Child_4">About My work.</h1>
         <p id="Child_5"><i>I am a react Developer and I can make any app look amazing.</i></p>  
+        <p id="child_6"><i>I Convert boring website into cool amazing new age websites with lot of animation and cool features.</i></p>
       </div>
     </>
     
